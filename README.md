@@ -43,7 +43,8 @@ The project uses PostgreSQL, Python, and Power BI to perform data analysis and p
 - August recorded the highest monthly transaction value.
 
 ## Dashboard
-Power BI dashboard screenshots and project files will be added to this repository.
+Explore the interactive Power BI report design, KPIs, and dashboard visuals in the [Power BI](./Power%20BI/) folder:
+- [Project Documentation & Dashboard Visuals](./Power%20BI/Banking_Analytics_Project_Documentation.pdf)
 
 ## Project Status
 Completed — documentation, SQL analysis, Python analysis, and Power BI dashboard.
